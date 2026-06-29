@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body text-ink bg-white antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background-color: #4FA89C;
+    color: #fff;
+  }
+}
+
+@layer components {
+  .article-wrap {
+    @apply mx-auto w-full max-w-article px-5;
+  }
+  .band-wrap {
+    @apply mx-auto w-full max-w-band px-5;
+  }
+  .eyebrow {
+    @apply font-display font-bold uppercase tracking-[0.18em] text-[12px] text-teal;
+  }
+  .h-display {
+    @apply font-display font-extrabold uppercase tracking-tight leading-[1.05];
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal px-7 py-4 font-display font-bold uppercase tracking-wide text-white text-[15px] shadow-soft transition-all duration-200 hover:bg-teal-dark hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus-visible:ring-4 focus-visible:ring-teal/30;
+  }
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-4 font-display font-bold uppercase tracking-wide text-white text-[15px] transition-all duration-200 hover:bg-black hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-ink/20;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
